@@ -1,0 +1,55 @@
+baseURL: "/"
+languageCode: en-us
+title: "GeekyPandaTales!"
+theme: "PaperMod"
+
+# Allow raw HTML from WordPress posts
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  env: production
+  title: "GeekyPandaTales!"
+  description: "A personal blog"
+  author: "GeekyPanda"
+  ShowToc: true
+  TocOpen: false
+  
+  # PaperMod Home Info Mode
+  homeInfoParams:
+    Title: "Hey there Traveller!"
+    Content: |
+      Welcome to **GeekyPandaTales** — a personal notebook for deep dives, technical breakdowns, and lab experiments.
+
+      Here you will find writeups on:
+      - **Cybersecurity & DFIR:** Malware analysis, Digital Forensics, and threat intelligence.
+      - **Linux Internals:** Containers, eBPF, namespaces, and kernel mechanics.
+      - **Low-Level Systems:** x86 Assembly, hardware hacking (UART), and reverse engineering.
+      - **LLMs and More:** Local Inference, Harnesses, LLM Use in Cyber and more.
+
+      **Have a seat, and as DualCore said: Hack All The Things!**
+
+
+  # PaperMod features
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 20
+    - identifier: contact
+      name: Contact
+      url: /contact/
+      weight: 30
